@@ -65,7 +65,7 @@ var UnderfoxTabBoard = {
     });
 
     this.updateVisibility = () => {
-      this.root.hidden = !Services.prefs.getBoolPref(this.pref, false);
+      this.root.hidden = !Services.prefs.getBoolPref(this.pref, true);
       if (!this.root.hidden) {
         this.render();
       }

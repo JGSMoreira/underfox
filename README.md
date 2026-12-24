@@ -2,11 +2,10 @@
 
 O Underfox é um projeto de navegador baseado no [Waterfox](https://www.waterfox.net/), derivado do Firefox. A ideia é manter as abas em grupos na borda inferior da janela. Ao puxar a barra para cima, cada grupo vira uma coluna de um quadro Kanban. Ao recolher o quadro, as abas mantêm a mesma ordem e o mesmo grupo.
 
-## Ative a barra inferior
+## Use a barra inferior
 
-Compile e execute o Underfox com `./mach run`. Em `about:config`, altere
-`browser.underfox.tabBoard.enabled` para `true`. A opção é experimental e vem
-desativada por padrão.
+Após compilar, execute `./mach run`. A barra inferior aparece ao abrir uma
+janela de navegação, sem configuração adicional.
 
 - Clique no controle de expansão ou arraste-o para cima. A barra recolhida
   mostra os mesmos grupos e a mesma ordem do quadro expandido.
