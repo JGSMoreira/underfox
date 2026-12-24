@@ -1,10 +1,26 @@
-# Waterfox
+# Underfox
 
-Waterfox is a customisable browser based on Mozilla Firefox. This repository contains Mozilla platform code, Waterfox product code, branding, features, packaging, and release files.
+O Underfox é um projeto de navegador baseado no [Waterfox](https://www.waterfox.net/), derivado do Firefox. A ideia é manter as abas em grupos na borda inferior da janela. Ao puxar a barra para cima, cada grupo vira uma coluna de um quadro Kanban. Ao recolher o quadro, as abas mantêm a mesma ordem e o mesmo grupo.
 
-## Building
+## Use a barra inferior
 
-Waterfox uses the Mozilla build system. The usual `./mach` entry points apply:
+Após compilar, execute `./mach run`. A barra inferior aparece ao abrir uma
+janela de navegação, sem configuração adicional.
+
+- Clique no controle de expansão ou arraste-o para cima. A barra recolhida
+  mostra os mesmos grupos e a mesma ordem do quadro expandido.
+- Clique em um cartão para mudar de aba. Arraste-o para outro grupo ou solte-o
+  sobre outra aba para posicioná-lo antes dela.
+- Use **Move selected tab** no quadro expandido para mover uma aba pelo teclado.
+- Crie, renomeie e personalize as colunas pelo menu de grupos da faixa de abas
+  padrão. Sessões e janelas privativas seguem as regras do Waterfox.
+
+Abas fixadas aparecem numa seção própria. Abas em visualização dividida podem
+ser selecionadas pelo quadro. Use a faixa padrão para reorganizá-las.
+
+## Compilação do navegador
+
+O código herdado do Waterfox usa o sistema de compilação da Mozilla. Consulte a [documentação do Firefox](https://firefox-source-docs.mozilla.org/) para preparar o ambiente. Os comandos principais são
 
 ```sh
 ./mach bootstrap
@@ -12,12 +28,3 @@ Waterfox uses the Mozilla build system. The usual `./mach` entry points apply:
 ./mach package
 ./mach test --auto
 ```
-
-## Contributing
-
-Most Firefox development documentation still applies to this tree. Use the Firefox Source Docs for the shared Mozilla build system, testing tools, and platform code.
-
-## Resources
-
-- [Waterfox website](https://www.waterfox.net/)
-- [Firefox Source Docs](https://firefox-source-docs.mozilla.org/)

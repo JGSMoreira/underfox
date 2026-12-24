@@ -105,9 +105,13 @@
   <link rel="localization" href="browser/waterfox/tabs.ftl"/>
   <link rel="localization" href="browser/waterfox/tree-tabs.ftl"/>
 
+  <link rel="localization" href="browser/underfox.ftl"/>
+  <link rel="stylesheet" href="chrome://browser/content/underfox-tab-board.css"/>
+
   <title data-l10n-id="browser-main-window-default-title"></title>
 
   <script src="chrome://browser/content/global-scripts.js"></script>
+  <script src="chrome://browser/content/underfox-tab-board.js"></script>
   <script src="chrome://browser/content/browser-main.js"></script>
 </head>
 <html:body xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
@@ -144,6 +148,16 @@
 #include navigator-toolbox.inc.xhtml
 
 #include browser-box.inc.xhtml
+
+  <html:section id="underfox-tab-board" hidden="hidden"
+                data-l10n-id="underfox-tab-board">
+    <html:button id="underfox-board-toggle" type="button"
+                 aria-controls="underfox-board-columns" aria-expanded="false"
+                 data-l10n-id="underfox-board-expand"/>
+    <html:div id="underfox-board-columns"/>
+    <html:select id="underfox-board-move" hidden="hidden"
+                 data-l10n-id="underfox-board-move"/>
+  </html:section>
 
   <html:template id="customizationPanel">
     <box id="customization-container" flex="1" hidden="true"><![CDATA[

@@ -794,6 +794,8 @@ var gBrowserInit = {
       document.documentElement.setAttribute("sessionrestored", "true");
     });
 
+    UnderfoxTabBoard.init();
+
     this.delayedStartupFinished = true;
     _resolveDelayedStartup();
     Services.obs.notifyObservers(window, "browser-delayed-startup-finished");
